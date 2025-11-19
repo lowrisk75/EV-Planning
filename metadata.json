@@ -1,0 +1,7 @@
+{
+  "name": "EcoRoute EV Planner",
+  "description": "An intelligent EV itinerary planner using Google Maps Grounding to find optimal charging stops with amenities, tailored to your vehicle's range and weather conditions.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
